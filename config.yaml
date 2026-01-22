@@ -1,0 +1,9 @@
+extractor:
+  dataset: diishasiing/revenue-for-cab-drivers
+  overwrite: false
+
+transformer:
+
+
+loader:
+
